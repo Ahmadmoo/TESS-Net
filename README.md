@@ -1,8 +1,6 @@
-# TESS-Net project page
+# TESS-Net project page (moved)
 
-Project page for **TESS-Net: Trust and Event-Edge-Guided State Space Deblurring Network** (WACV 2027).
+The project page for **TESS-Net: Trust and Event-Edge-Guided State Space Deblurring Network** (WACV 2027) now lives at
+https://slu-airlab.github.io/TessNet/ (code: https://github.com/SLU-AIRLab/TessNet).
 
-- Project page: https://ahmadmoo.github.io/TESS-Net/
-- Code: https://github.com/SLU-AIRLab/TessNet
-
-This branch holds the static site served by GitHub Pages (`index.html` plus `static/`).
+This branch only redirects old links to the new address.
